@@ -263,6 +263,13 @@
       background: #fff;
     }
 
+    .graph-card-label {
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+
     .graph-controls {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
@@ -273,6 +280,7 @@
 
     .graph-controls label { display: flex; flex-direction: column; font-weight: 600; gap: 2px; }
     .graph-controls input { padding: 0.3rem; border: 1px solid var(--border); border-radius: 4px; font-size: 0.8rem; }
+    .graph-controls input::placeholder { color: #94a3b8; }
     .graph-canvas-wrap { text-align: center; }
     canvas.plot-canvas {
       border: 1px solid #94a3b8;
@@ -336,7 +344,7 @@
 <header>
   <div>
     <h1>AP Biology: Enzyme Activity (Potato Catalase Assay)</h1>
-    <p>Floating Filter Paper Disc Bioassay &bull; Reaction: 2H₂O₂ + Catalase &rarr; 2H₂O + O₂ + Catalase</p>
+    <p>Floating Filter Paper Disc Bioassay &bull; Reaction: 2H<sub>2</sub>O<sub>2</sub> + Catalase &rarr; 2H<sub>2</sub>O + O<sub>2</sub> + Catalase</p>
   </div>
   <div class="student-meta">
     <label>Student Name
@@ -390,7 +398,7 @@
             <li>Keep potato catalase stock (100 units/mL) in an ice bath (4&deg;C).</li>
             <li>Immerse 2.1 cm filter paper disc into enzyme solution for <strong>5 seconds</strong> using forceps.</li>
             <li>Drain disc on paper towel for <strong>10 seconds</strong>.</li>
-            <li>Place disc at the bottom of the 40 mL H₂O₂ beaker and time until the disc floats flat on top of the solution.</li>
+            <li>Place disc at the bottom of the 40 mL H<sub>2</sub>O<sub>2</sub> beaker and time until the disc floats flat on top of the solution.</li>
           </ol>
         </div>
 
@@ -425,9 +433,9 @@
         <canvas id="simCanvas" width="680" height="400"></canvas>
 
         <div style="width: 100%; display: flex; justify-content: space-between; font-size: 0.82rem; color: var(--muted); margin-top: 0.5rem;">
-          <span> Left: Catalase Extract (in Ice Bath)</span>
+          <span>Left: Catalase Extract (in Ice Bath)</span>
           <span>Center: Paper Towel Drain (10s)</span>
-          <span>Right: 50 mL Reaction Beaker (40 mL H₂O₂)</span>
+          <span>Right: 50 mL Reaction Beaker (40 mL H<sub>2</sub>O<sub>2</sub>)</span>
         </div>
       </div>
     </div>
@@ -444,7 +452,7 @@
       </div>
 
       <!-- TABLE 1 -->
-      <h3>Table 1 – Effect of Enzyme Concentration on Rate of Activity (Substrate: 40 mL of 3.0% H₂O₂ at 22&deg;C)</h3>
+      <h3>Table 1 – Effect of Enzyme Concentration on Rate of Activity (Substrate: 40 mL of 3.0% H<sub>2</sub>O<sub>2</sub> at 22&deg;C)</h3>
       <table>
         <thead>
           <tr>
@@ -477,7 +485,7 @@
       </table>
 
       <!-- TABLE 3 -->
-      <h3>Table 3 – Effect of Temperature on Rate of Enzyme Activity (100 units/mL Catalase; 3.0% H₂O₂)</h3>
+      <h3>Table 3 – Effect of Temperature on Rate of Enzyme Activity (100 units/mL Catalase; 3.0% H<sub>2</sub>O<sub>2</sub>)</h3>
       <table>
         <thead>
           <tr>
@@ -494,7 +502,7 @@
       </table>
 
       <!-- TABLE 4 -->
-      <h3>Table 4 – Effect of an Inhibitor (Hydroxylamine) on Enzyme Activity (100 units/mL Catalase; 3.0% H₂O₂)</h3>
+      <h3>Table 4 – Effect of an Inhibitor (Hydroxylamine) on Enzyme Activity (100 units/mL Catalase; 3.0% H<sub>2</sub>O<sub>2</sub>)</h3>
       <table>
         <thead>
           <tr>
@@ -608,8 +616,8 @@
         In this investigation, you study the enzyme <strong>catalase</strong>, isolated from fresh potato tubers (50 g potato tissue homogenized in 50 mL cold distilled water + crushed ice, filtered through cheesecloth, brought to 100 mL total volume = <strong>100 units/mL</strong> stock kept in an ice bath).
       </p>
       <p style="margin-bottom: 0.75rem;">
-        Catalase accelerates the breakdown of toxic hydrogen peroxide ($\text{H}_2\text{O}_2$) in peroxisomes according to the summary reaction:
-        <br><strong>$2\text{H}_2\text{O}_2 + \text{catalase} \rightarrow 2\text{H}_2\text{O} + \text{O}_2 + \text{catalase}$</strong>
+        Catalase accelerates the breakdown of toxic hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>) in peroxisomes according to the summary reaction:
+        <br><strong>2H<sub>2</sub>O<sub>2</sub> + catalase &rarr; 2H<sub>2</sub>O + O<sub>2</sub> + catalase</strong>
       </p>
       <h3>Dilution Reference Guides</h3>
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
@@ -627,9 +635,9 @@
           </table>
         </div>
         <div>
-          <strong>Part II: Substrate ($\text{H}_2\text{O}_2$) Dilutions (40 mL total)</strong>
+          <strong>Part II: Substrate (H<sub>2</sub>O<sub>2</sub>) Dilutions (40 mL total)</strong>
           <table>
-            <thead><tr><th>Beaker</th><th>3.0% H₂O₂ (mL)</th><th>Room-Temp Water (mL)</th></tr></thead>
+            <thead><tr><th>Beaker</th><th>3.0% H<sub>2</sub>O<sub>2</sub> (mL)</th><th>Room-Temp Water (mL)</th></tr></thead>
             <tbody>
               <tr><td>0.0%</td><td>0.0 mL</td><td>40.0 mL</td></tr>
               <tr><td>0.75%</td><td>10.0 mL</td><td>30.0 mL</td></tr>
@@ -689,9 +697,6 @@
       ]
     }
   };
-
-  // Store recorded trial values
-  const recordedTrials = {};
 
   function switchTab(tabId, btn) {
     document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
@@ -777,7 +782,7 @@
   const ctx = canvas.getContext('2d');
   let animId = null;
   let simState = {
-    phase: 'idle', // 'soak', 'drain', 'react', 'done'
+    phase: 'idle',
     elapsed: 0,
     targetReactTime: 10,
     discX: 115,
@@ -809,7 +814,6 @@
     document.getElementById('runTrial1Btn').disabled = true;
     document.getElementById('runTrial2Btn').disabled = true;
 
-    // Generate realistic reaction time with +/- 6% random biological noise
     let reactTime = cond.baseTime;
     if (isFinite(reactTime)) {
       const variation = 1 + (Math.random() * 0.12 - 0.06);
@@ -859,12 +863,10 @@
         if (isFinite(simState.targetReactTime)) {
           document.getElementById('assayPhaseBadge').textContent = 'Step 3/3: Measuring O₂ buoyancy time in H₂O₂...';
           const progress = Math.min(1, t / simState.targetReactTime);
-          // Ease-in buoyancy curve as O2 bubbles accumulate on fibers
           const eased = Math.pow(progress, 1.6);
           simState.discY = bottomY - eased * (bottomY - topY);
           document.getElementById('stopwatchDisplay').textContent = Math.min(simState.targetReactTime, t).toFixed(1) + ' s';
 
-          // Spawn O2 micro-bubbles around the disc
           if (Math.random() < 0.65) {
             simState.bubbles.push({
               x: simState.discX + (Math.random() * 24 - 12),
@@ -878,10 +880,8 @@
             return;
           }
         } else {
-          // Non-reactive condition (0% enzyme, 0% substrate, 65C+ denatured, or hydroxylamine inhibitor)
           document.getElementById('assayPhaseBadge').textContent = 'Step 3/3: Observing disc in H₂O₂ (No O₂ evolution)...';
           simState.discY = bottomY;
-          // Fast-forward timeout after 15s of sim time to represent >120s no-float
           const displayClock = Math.min(120.0, t * 8.0);
           document.getElementById('stopwatchDisplay').textContent = displayClock.toFixed(1) + ' s';
           if (displayClock >= 120.0) {
@@ -891,7 +891,6 @@
         }
       }
 
-      // Update rising bubbles
       simState.bubbles.forEach(b => { b.y -= 1.6; });
       simState.bubbles = simState.bubbles.filter(b => b.y > 195);
 
@@ -936,12 +935,10 @@
     ctx.lineWidth = 2;
     ctx.fillRect(45, 220, 140, 110);
     ctx.strokeRect(45, 220, 140, 110);
-    // Ice cubes
     ctx.fillStyle = 'rgba(255,255,255,0.85)';
     for (let i = 0; i < 5; i++) {
       ctx.fillRect(52 + i * 25, 305, 18, 16);
     }
-    // Inner Enzyme Beaker
     ctx.fillStyle = 'rgba(254, 240, 138, 0.55)';
     ctx.fillRect(75, 230, 80, 95);
     ctx.strokeRect(75, 190, 80, 135);
@@ -968,7 +965,6 @@
     const condIdx = document.getElementById('condSelect').value;
     const cond = LAB_DATA[expKey]?.conditions[condIdx];
 
-    // Optional Temperature Water Bath jacket for Part III
     if (expKey === 'part3') {
       ctx.fillStyle = cond.tempLabel === '65+' ? 'rgba(254, 202, 202, 0.45)' : 'rgba(224, 242, 254, 0.5)';
       ctx.strokeStyle = '#64748b';
@@ -979,14 +975,12 @@
       ctx.fillText(`Water Bath: ${cond.exactTemp}`, 525, 368);
     }
 
-    // Reaction Beaker Liquid (40 mL level)
     ctx.fillStyle = 'rgba(219, 234, 254, 0.7)';
     ctx.fillRect(470, 195, 110, 130);
     ctx.strokeStyle = '#334155';
     ctx.lineWidth = 2.5;
     ctx.strokeRect(470, 160, 110, 165);
 
-    // Graduation marks
     ctx.strokeStyle = '#64748b';
     ctx.lineWidth = 1;
     for (let m = 1; m <= 4; m++) {
@@ -1022,7 +1016,7 @@
       ctx.stroke();
     });
 
-    // Draw Forceps (when soaking or draining or idle)
+    // Draw Forceps
     if (simState.phase === 'idle' || simState.phase === 'soak' || simState.phase === 'drain') {
       ctx.strokeStyle = '#475569';
       ctx.lineWidth = 3;
@@ -1046,10 +1040,10 @@
 
   // Interactive Student Graphing System
   const GRAPH_CONFIGS = [
-    { id: 'g1', title: 'Graph 1: Catalase Concentration vs. Rate', xLabel: 'Enzyme Concentration (units/mL)', yLabel: 'Reaction Rate R = 1/t (s⁻¹)', xMax: 100, yMax: 0.20 },
-    { id: 'g2', title: 'Graph 2: Substrate (H₂O₂) Conc. vs. Rate', xLabel: 'Substrate Concentration (%)', yLabel: 'Reaction Rate R = 1/t (s⁻¹)', xMax: 3.0, yMax: 0.20 },
-    { id: 'g3', title: 'Graph 3: Temperature vs. Enzyme Rate', xLabel: 'Temperature (°C)', yLabel: 'Reaction Rate R = 1/t (s⁻¹)', xMax: 70, yMax: 0.25 },
-    { id: 'g4', title: 'Graph 4: Effect of Hydroxylamine Inhibitor', xLabel: 'Condition (1 = Control, 2 = Inhibitor)', yLabel: 'Reaction Rate R = 1/t (s⁻¹)', xMax: 3, yMax: 0.20 }
+    { id: 'g1', cardLabel: 'Graph 1', title: 'Graph 1: Catalase Concentration vs. Rate', xLabel: 'Enzyme Concentration (units/mL)', yLabel: 'Reaction Rate R = 1/t (s⁻¹)', xMax: 100, yMax: 0.20 },
+    { id: 'g2', cardLabel: 'Graph 2', title: '', xLabel: '', yLabel: '', xMax: 3.0, yMax: 0.20 },
+    { id: 'g3', cardLabel: 'Graph 3', title: '', xLabel: '', yLabel: '', xMax: 70, yMax: 0.25 },
+    { id: 'g4', cardLabel: 'Graph 4', title: '', xLabel: '', yLabel: '', xMax: 3, yMax: 0.20 }
   ];
 
   const graphPlots = { g1: [], g2: [], g3: [], g4: [] };
@@ -1058,15 +1052,16 @@
     const container = document.getElementById('graphsContainer');
     container.innerHTML = GRAPH_CONFIGS.map(cfg => `
       <div class="graph-card">
+        <div class="graph-card-label no-print">${cfg.cardLabel}</div>
         <div class="graph-controls no-print">
           <label>Graph Title
-            <input type="text" id="${cfg.id}_title" value="${cfg.title}" oninput="renderGraph('${cfg.id}')">
+            <input type="text" id="${cfg.id}_title" value="${cfg.title}" placeholder="Enter graph title..." oninput="renderGraph('${cfg.id}')">
           </label>
           <label>X-Axis Label
-            <input type="text" id="${cfg.id}_xlabel" value="${cfg.xLabel}" oninput="renderGraph('${cfg.id}')">
+            <input type="text" id="${cfg.id}_xlabel" value="${cfg.xLabel}" placeholder="Enter X-axis label..." oninput="renderGraph('${cfg.id}')">
           </label>
           <label>Y-Axis Label
-            <input type="text" id="${cfg.id}_ylabel" value="${cfg.yLabel}" oninput="renderGraph('${cfg.id}')">
+            <input type="text" id="${cfg.id}_ylabel" value="${cfg.yLabel}" placeholder="Enter Y-axis label..." oninput="renderGraph('${cfg.id}')">
           </label>
           <label>X-Axis Max
             <input type="number" id="${cfg.id}_xmax" value="${cfg.xMax}" step="any" oninput="renderGraph('${cfg.id}')">
@@ -1109,7 +1104,6 @@
     const xMax = parseFloat(document.getElementById(`${gid}_xmax`).value) || 100;
     const yMax = parseFloat(document.getElementById(`${gid}_ymax`).value) || 0.2;
 
-    // Check if clicking near an existing point to remove it
     const pts = graphPlots[gid];
     for (let i = 0; i < pts.length; i++) {
       const ptPx = padLeft + (pts[i].x / xMax) * plotW;
@@ -1156,7 +1150,6 @@
 
     const steps = 5;
     for (let i = 0; i <= steps; i++) {
-      // Horizontal grid
       const y = padTop + (plotH / steps) * i;
       const yVal = (yMax * (1 - i / steps)).toFixed(yMax < 1 ? 2 : 1);
       gctx.beginPath();
@@ -1166,7 +1159,6 @@
       gctx.textAlign = 'right';
       gctx.fillText(yVal, padLeft - 6, y + 3);
 
-      // Vertical grid
       const x = padLeft + (plotW / steps) * i;
       const xVal = (xMax * (i / steps)).toFixed(xMax <= 5 ? 2 : 0);
       gctx.beginPath();
